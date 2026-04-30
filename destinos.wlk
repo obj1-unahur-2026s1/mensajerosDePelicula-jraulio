@@ -1,14 +1,11 @@
-import mensajeros.*
-import paquete.*
-
 object brooklyn {
-  method dejaPasar(mensajero) {
-    return mensajero.pesoTotal() <= 1000
+  method dejaPasar(unMensajero) {
+    return unMensajero.pesoTotal() <= 100
   }
 }
 
-object matrix {
-  method dejaPasar(mensajero) {
-    return mensajero.puedeLlamar()
-  }
+object laMatrix {
+    method dejaPasar(unMensajero) {
+        return unMensajero.puedeLlamar()
+    }
 }
